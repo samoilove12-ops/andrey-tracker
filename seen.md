@@ -8,3 +8,8 @@
 2026-11-30 | risingstars jobs.php — Featured Exhibition/Adagio couple Latin/Salsa (до 20.01.2027) | Rising Stars adagio couple
 2026-11-30 | risingstars jobs.php — Maldives luxury resort Christmas/NY casting | Rising Stars Maldives
 2026-11-30 | risingstars jobs.php — Vietnam 2026 dancers & couples casting | Rising Stars Vietnam
+2026-11-30 | StarQuest Dance Competition Tour — company manager (playbill) | StarQuest CM
+2026-11-30 | https://playbill.com/job/touring-company-managers-short-term-long-term-options/f87a0d3f-b929-4b38-952e-a93646d7e12d | Touring Company Managers
+2026-11-30 | WDO World Solo Titles Kaohsiung 27.08.2027 | WDO Kaohsiung
+2026-11-30 | WDC World Cup Taipei 03.07.2027 | WDC Taipei
+2026-11-30 | Indeed — US studios with visa sponsorship (Miami, Houston) | US studios visa
