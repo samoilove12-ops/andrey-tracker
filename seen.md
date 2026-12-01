@@ -13,3 +13,8 @@
 2026-11-30 | WDO World Solo Titles Kaohsiung 27.08.2027 | WDO Kaohsiung
 2026-11-30 | WDC World Cup Taipei 03.07.2027 | WDC Taipei
 2026-11-30 | Indeed — US studios with visa sponsorship (Miami, Houston) | US studios visa
+2026-12-01 | https://www.backstage.com/casting/shall-we-dance-2027-tour-3333405/ | Shall We Dance 2027 tour
+2026-12-01 | https://thailandlatinextravaganza.com/artists | TLE 2027 Bangkok
+2026-12-01 | https://dancecamps.dk/ | Summer DanceCamp DK 2027
+2026-12-01 | https://www.enjoyballroomandlatin.eu/en/home-2/ | Amstel Dance Trophy 2027
+2026-12-01 | https://www.vikingcareers.com/global/en/entertainment-enrichment | Viking Entertainment
