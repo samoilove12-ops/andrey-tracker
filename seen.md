@@ -18,3 +18,6 @@
 2026-12-01 | https://dancecamps.dk/ | Summer DanceCamp DK 2027
 2026-12-01 | https://www.enjoyballroomandlatin.eu/en/home-2/ | Amstel Dance Trophy 2027
 2026-12-01 | https://www.vikingcareers.com/global/en/entertainment-enrichment | Viking Entertainment
+2026-12-02 | https://www.quickquickslowtravel.com/dancecruises | QQS Mediterranean Dance Cruise
+2026-12-02 | https://dancinatsea.com/ | Dancin' at Sea
+2026-12-02 | Naples FL ballroom studio up to $120k | Naples FL studio
