@@ -21,3 +21,7 @@
 2026-12-02 | https://www.quickquickslowtravel.com/dancecruises | QQS Mediterranean Dance Cruise
 2026-12-02 | https://dancinatsea.com/ | Dancin' at Sea
 2026-12-02 | Naples FL ballroom studio up to $120k | Naples FL studio
+2026-12-03 | https://jobs.robinson.com/en/jobs/dancer-and-choreographer/ | ROBINSON Dancer & Choreographer
+2026-12-03 | https://www.glassdoor.com/job-listing/dance-instructor-cruise-ships-wofsg-JV_KO0,29_KE30,35.htm?jl=1009788049981 | WofSG Dance Instructor
+2026-12-03 | https://thedanceatlas.com/events/dance-cruise-2027-spain-africa-malta-amp-italy/127312 | Dance Cruise 2027 Med
+2026-12-03 | https://www.holidayanddance.co.uk/ | Holiday & Dance
