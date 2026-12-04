@@ -25,3 +25,7 @@
 2026-12-03 | https://www.glassdoor.com/job-listing/dance-instructor-cruise-ships-wofsg-JV_KO0,29_KE30,35.htm?jl=1009788049981 | WofSG Dance Instructor
 2026-12-03 | https://thedanceatlas.com/events/dance-cruise-2027-spain-africa-malta-amp-italy/127312 | Dance Cruise 2027 Med
 2026-12-03 | https://www.holidayanddance.co.uk/ | Holiday & Dance
+2026-12-04 | https://clubmedjobs.com/en/job/%CE%B9%CF%83%CF%81%CE%B1%CE%B7%CE%BB/choreographer-dancer-m-w/2748/10369270400 | Club Med Choreographer
+2026-12-04 | https://agency.thepending.com/jobs/job/1b46a3f3-c959-4a00-8405-868e5969d80f/ | Pending Agency ROBINSON choreographer
+2026-12-04 | https://masterscupdance.com/ | Masters Cup Beijing 2027
+2026-12-04 | https://www.hotelstaffjob.com/seasonal-hospitality-entertainment-careers/ | Resort choreographer/dance captain 2027
