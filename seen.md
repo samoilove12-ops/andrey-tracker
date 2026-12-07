@@ -32,3 +32,6 @@
 2026-12-05 | https://risingstars-talents.com/entertainers-for-hire/dancers/solo/male-salsa-dancers/ | Rising Stars solo roster
 2026-12-05 | WDSF DanceSport Festival Blackpool May 2027 | WDSF Blackpool
 2026-12-05 | https://www.jobsbynordics.com/jobs/8498671-seasonal-job-2027-hotel-entertainer-in-greek-islands-and-cyprus | Hotel entertainer GR/CY
+2026-12-07 | https://www.crewforcruises.com/jobs/122868/terms-and-conditions | P&O Entertainment Manager
+2026-12-07 | WDC World Masters Latin Innsbruck 2027 | WDC Innsbruck
+2026-12-07 | RWS Manager Sea Production Queens | RWS office
