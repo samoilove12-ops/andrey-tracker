@@ -35,3 +35,6 @@
 2026-12-07 | https://www.crewforcruises.com/jobs/122868/terms-and-conditions | P&O Entertainment Manager
 2026-12-07 | WDC World Masters Latin Innsbruck 2027 | WDC Innsbruck
 2026-12-07 | RWS Manager Sea Production Queens | RWS office
+2026-12-08 | https://www.pocruisescareers.co.uk/roles-and-opportunities/entertainment-and-production/ | P&O Show Company Manager
+2026-12-08 | https://www.clubdanceholidays.com/ | Club Dance Holidays Huelva
+2026-12-08 | https://www.rolluptherug.com/usa-and-intl-workshops.php | Med Dance Cruise EviActive
