@@ -38,3 +38,6 @@
 2026-12-08 | https://www.pocruisescareers.co.uk/roles-and-opportunities/entertainment-and-production/ | P&O Show Company Manager
 2026-12-08 | https://www.clubdanceholidays.com/ | Club Dance Holidays Huelva
 2026-12-08 | https://www.rolluptherug.com/usa-and-intl-workshops.php | Med Dance Cruise EviActive
+2026-12-09 | https://www.ankaraopen.com/training-camp | Ankara Open camp 2027
+2026-12-09 | https://www.dancesportsystem.com/dst-events/ | Valencia DanceSport Cup 2027
+2026-12-09 | https://www.danceplug.com/auditions/cruise-lines | DancePlug cruise lines
