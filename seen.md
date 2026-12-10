@@ -41,3 +41,6 @@
 2026-12-09 | https://www.ankaraopen.com/training-camp | Ankara Open camp 2027
 2026-12-09 | https://www.dancesportsystem.com/dst-events/ | Valencia DanceSport Cup 2027
 2026-12-09 | https://www.danceplug.com/auditions/cruise-lines | DancePlug cruise lines
+2026-12-10 | Dance Studios Dubai 10-Dance male instructor (ae.indeed) | Dance Studios Dubai
+2026-12-10 | https://dubaidance.com/about-us/career-opportunities | Dubai Dance careers
+2026-12-10 | https://arthurmurraydubai.com/careers/ | Arthur Murray Dubai
