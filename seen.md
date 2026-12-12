@@ -44,3 +44,6 @@
 2026-12-10 | Dance Studios Dubai 10-Dance male instructor (ae.indeed) | Dance Studios Dubai
 2026-12-10 | https://dubaidance.com/about-us/career-opportunities | Dubai Dance careers
 2026-12-10 | https://arthurmurraydubai.com/careers/ | Arthur Murray Dubai
+2026-12-12 | https://www.rolluptherug.com/usa-and-intl-workshops.php | Valencia Summer Camp Dance Week 2027
+2026-12-12 | https://www.indeed.com/q-Latin-Ballroom-Dance-Instructor-jobs.html | Nencini Ballroom Orlando (отсеяно)
+2026-12-12 | https://www.entertainersworldwidejobs.com/male-dancer-jobs/male-dancers-required-cruise-ship-78102 | EWJ Male Dancers June 2027 (отсеяно)
