@@ -47,3 +47,5 @@
 2026-12-12 | https://www.rolluptherug.com/usa-and-intl-workshops.php | Valencia Summer Camp Dance Week 2027
 2026-12-12 | https://www.indeed.com/q-Latin-Ballroom-Dance-Instructor-jobs.html | Nencini Ballroom Orlando (отсеяно)
 2026-12-12 | https://www.entertainersworldwidejobs.com/male-dancer-jobs/male-dancers-required-cruise-ship-78102 | EWJ Male Dancers June 2027 (отсеяно)
+2026-12-13 | https://www.dancesportsystem.com/master-evolution-training-camp-2027-valencia/ | Master Evolution Training Camp Valencia 2027
+2026-12-13 | https://danceeurope.net/auditions/ | Sweetbird European tour (отсеяно)
