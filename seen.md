@@ -49,3 +49,7 @@
 2026-12-12 | https://www.entertainersworldwidejobs.com/male-dancer-jobs/male-dancers-required-cruise-ship-78102 | EWJ Male Dancers June 2027 (отсеяно)
 2026-12-13 | https://www.dancesportsystem.com/master-evolution-training-camp-2027-valencia/ | Master Evolution Training Camp Valencia 2027
 2026-12-13 | https://danceeurope.net/auditions/ | Sweetbird European tour (отсеяно)
+2026-12-14 | https://freehire.me/jobs/dance-instructor-ballroom-explora-journeys-hc3hzalv | Explora Journeys Dance Instructor Ballroom
+2026-12-14 | https://www.allcruisejobs.com/search/dance/ | MSC Dance Instructor Ballroom Lead (22.11)
+2026-12-14 | https://www.athena-cbh.com/activity-holidays/dance-holidays/ | Athena Beach Hotel Paphos
+2026-12-14 | https://dancebreaks.com/ballroom-and-latin-dance-holidays/ | Dancebreaks
