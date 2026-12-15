@@ -53,3 +53,6 @@
 2026-12-14 | https://www.allcruisejobs.com/search/dance/ | MSC Dance Instructor Ballroom Lead (22.11)
 2026-12-14 | https://www.athena-cbh.com/activity-holidays/dance-holidays/ | Athena Beach Hotel Paphos
 2026-12-14 | https://dancebreaks.com/ballroom-and-latin-dance-holidays/ | Dancebreaks
+2026-12-15 | https://scarlettentertainment.com/us/acts/latin-and-ballroom-dance-shows | Scarlett Entertainment
+2026-12-15 | https://kalamatadancecup.com/index.php/en/adjudicators-dancesport | Kalamata Dance Competition
+2026-12-15 | https://careers.msccruises.com/gb/en/job/1523/Dance-Instructor-Ballroom | MSC official job 1523
