@@ -56,3 +56,4 @@
 2026-12-15 | https://scarlettentertainment.com/us/acts/latin-and-ballroom-dance-shows | Scarlett Entertainment
 2026-12-15 | https://kalamatadancecup.com/index.php/en/adjudicators-dancesport | Kalamata Dance Competition
 2026-12-15 | https://careers.msccruises.com/gb/en/job/1523/Dance-Instructor-Ballroom | MSC official job 1523
+2026-12-16 | https://spectre.com.ua/vac/ballroom-dancers/ | Spectre тренер бальных за границей
