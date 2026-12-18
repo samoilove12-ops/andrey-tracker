@@ -57,3 +57,6 @@
 2026-12-15 | https://kalamatadancecup.com/index.php/en/adjudicators-dancesport | Kalamata Dance Competition
 2026-12-15 | https://careers.msccruises.com/gb/en/job/1523/Dance-Instructor-Ballroom | MSC official job 1523
 2026-12-16 | https://spectre.com.ua/vac/ballroom-dancers/ | Spectre тренер бальных за границей
+2026-12-18 | https://jobs-asia.riu.com/jobs/7749727-entertainment-manager | RIU Entertainment Manager Maldives
+2026-12-18 | https://entertainmentanimationjobs.com/job/entertainers-iberostar/ | Iberostar Entertainers Spain 2027
+2026-12-18 | https://jobs-asia.riu.com/jobs/8362978-entertainment-dancer | RIU Entertainment Dancer Mauritius (отсеяно)
