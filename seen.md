@@ -60,3 +60,5 @@
 2026-12-18 | https://jobs-asia.riu.com/jobs/7749727-entertainment-manager | RIU Entertainment Manager Maldives
 2026-12-18 | https://entertainmentanimationjobs.com/job/entertainers-iberostar/ | Iberostar Entertainers Spain 2027
 2026-12-18 | https://jobs-asia.riu.com/jobs/8362978-entertainment-dancer | RIU Entertainment Dancer Mauritius (отсеяно)
+2026-12-19 | https://jobs-asia.riu.com/jobs/7192841-entertainment-manager | RIU Entertainment Manager Phuket
+2026-12-19 | https://www.wdcdance.com/wdc-calendar/ | JBDF International Tokyo 2027
