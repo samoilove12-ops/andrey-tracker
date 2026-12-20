@@ -62,3 +62,5 @@
 2026-12-18 | https://jobs-asia.riu.com/jobs/8362978-entertainment-dancer | RIU Entertainment Dancer Mauritius (отсеяно)
 2026-12-19 | https://jobs-asia.riu.com/jobs/7192841-entertainment-manager | RIU Entertainment Manager Phuket
 2026-12-19 | https://www.wdcdance.com/wdc-calendar/ | JBDF International Tokyo 2027
+2026-12-20 | https://dancingopportunities.com/international-casting-call-singers-dancers-summer-2027-greece/ | Palmera Entertainment Greece 2027 (отсеяно)
+2026-12-20 | https://recruitment.remarcoperations.com/ | Remarc Operations Greece (справочно)
