@@ -64,3 +64,5 @@
 2026-12-19 | https://www.wdcdance.com/wdc-calendar/ | JBDF International Tokyo 2027
 2026-12-20 | https://dancingopportunities.com/international-casting-call-singers-dancers-summer-2027-greece/ | Palmera Entertainment Greece 2027 (отсеяно)
 2026-12-20 | https://recruitment.remarcoperations.com/ | Remarc Operations Greece (справочно)
+2026-12-21 | https://stilettoentertainment.com/content/jobopportunities_productionmanager.html | STILETTO casting/production manager
+2026-12-21 | https://www.cruiseshipjob.com/mvc/j1534/Major-Cruise-Line-jobs-Stage-and-Production-Manager | Stage & Production Manager major cruise line
