@@ -69,3 +69,4 @@
 2026-12-25 | https://www.primelineagency.com/jobs/guest-entertainer | Primeline Guest Entertainer (идея)
 2026-12-26 | https://www.palaisdedanse.com/ | Palais de Danse Dubai (питч)
 2026-12-29 | https://en.wikipedia.org/wiki/VidantaWorld | VidantaWorld (идея)
+2027-01-01 | https://www.glassdoor.com/job-listing/dance-instructor-cruise-ships-world-of-seamen-group-JV_IC2547194_KO0,29_KE30,51.htm?jl=1009788049981 | WofSG Glassdoor (7 мес., дубль)
